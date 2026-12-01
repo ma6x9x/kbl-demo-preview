@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your hair day, lash day, glow day — K Beauty Lounge</title>
+  <meta name="description" content="Your hair day, lash day, glow day. Warminster’s prettiest little lounge. Hair, lashes, brows, skin, and makeup in Warminster, PA. Demo preview — not the live site.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/hero-wall-800.webp" type="image/webp" media="(max-width: 800px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero-wall-1800.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high">
+  <style>:root{--color-bg:#F6EFE8;--color-surface:#FFF8F2;--color-text:#14110F;--color-moss:#14231C;--color-accent:#F4B8C5;--color-accent-text:#14110F;--color-border:#E4D6CA;--color-focus:#7A3548;--font-display:"Fraunces","Times New Roman",serif;--font-body:"Figtree",system-ui,sans-serif;--size-display:clamp(2.4rem,6.5vw,4.2rem);--header-h:4.25rem;--banner-h:2.35rem;--bookbar-h:0px;--radius-pill:999px;--radius-md:16px;--offset:4px 4px 0 #14231C;--max:1180px}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font-body);font-size:1.125rem;line-height:1.6;color:var(--color-text);background:var(--color-bg)}
+img{max-width:100%;height:auto;display:block}
+.skip{position:absolute;left:12px;top:12px;z-index:1000;background:var(--color-text);color:#fff;padding:8px 14px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.demo-banner{background:var(--color-moss);color:#F6EFE8;font-size:.8125rem;text-align:center;padding:.45rem 1rem;min-height:var(--banner-h)}
+.header{position:sticky;top:0;z-index:40;background:var(--color-bg);border-bottom:1px solid var(--color-border)}
+.header-inner{max-width:1280px;margin:0 auto;min-height:var(--header-h);display:flex;align-items:center;gap:16px;padding:0 20px}
+.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--color-moss);font-family:var(--font-display);font-style:italic;font-weight:600;font-size:1.2rem}
+.wordmark img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--color-moss)}
+.nav{display:none}
+.nav-toggle{margin-left:auto;background:var(--color-surface);border:2px solid var(--color-moss);color:var(--color-moss);border-radius:var(--radius-pill);min-height:44px;padding:0 16px;font:inherit;font-weight:600;box-shadow:3px 3px 0 var(--color-moss)}
+.btn,.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--radius-pill);font-family:var(--font-body);font-weight:600;font-size:1rem;text-decoration:none;border:2px solid var(--color-moss);box-shadow:var(--offset)}
+.btn-primary,.pill-primary{background:var(--color-accent);color:var(--color-accent-text)}
+.btn-secondary,.pill-secondary{background:var(--color-surface);color:var(--color-moss)}
+.glow{font-family:var(--font-display);font-style:italic;font-weight:600;color:var(--color-moss);text-shadow:0 0 10px rgba(244,184,197,.55),0 0 22px rgba(255,248,242,.45)}
+@media(max-width:899px){body{--bookbar-h:72px;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--color-bg);border-top:1px solid var(--color-border)}.bookbar .btn{flex:1}}
+@media(min-width:900px){.nav{display:flex;align-items:center;gap:18px;margin-left:auto}.nav a{color:var(--color-text);text-decoration:none;font-size:.95rem;font-weight:500;padding:8px 0}.nav-toggle{display:none}.bookbar{display:none}}
+.hero{background:var(--color-bg);color:var(--color-moss);padding:16px 0 0}
+.hero-photo{max-width:var(--max);margin:0 auto;padding:0 24px}
+.hero-photo img{width:100%;height:auto;display:block;object-fit:contain;border-radius:var(--radius-md);border:2px solid var(--color-moss);box-shadow:5px 5px 0 var(--color-moss);background:var(--color-moss)}
+.hero-grid{max-width:var(--max);margin:0 auto;padding:40px 24px 56px}
+.hero h1{font-family:var(--font-display);font-weight:500;font-size:var(--size-display);color:var(--color-moss);max-width:14ch;margin:0 0 16px;line-height:1.12}
+.hero .sub{font-size:clamp(1.1rem,2vw,1.35rem);color:#5A524C;max-width:28ch;margin:0 0 28px}
+.visit-pills{display:flex;flex-direction:column;gap:14px;margin:0;max-width:46rem}
+.visit-pills a{width:100%;min-height:56px;text-align:center}
+@media(min-width:700px){.visit-pills{flex-direction:row}.visit-pills a{flex:1}}
+</style>
+  <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css"></noscript>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "K Beauty Lounge",
+  "url": "https://k-beauty-lounge.square.site",
+  "image": "images/hero-wall.jpg",
+  "telephone": "+12159308252",
+  "email": "thekbeautylounge@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "240 York Rd, Unit A",
+    "addressLocality": "Warminster",
+    "addressRegion": "PA",
+    "postalCode": "18974",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.196748,
+    "longitude": -75.102152
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"19:00"}
+  ],
+  "sameAs": [
+    "https://www.instagram.com/k.beauty_lounge/",
+    "https://www.facebook.com/k.beautylounge",
+    "https://www.tiktok.com/@kbeautylounge",
+    "https://k-beauty-lounge.square.site"
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": "https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-banner"><strong>Demo preview</strong> — this is not the live K Beauty Lounge site. Nothing has been published.</div>
+  <header class="header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-current="page">
+        <img src="images/logo-72.jpg" srcset="images/logo-72.jpg 72w, images/logo-96.jpg 96w, images/logo.jpg 400w" sizes="36px" width="400" height="400" alt="">
+        <span>K Beauty Lounge</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="bridal.html">Bridal &amp; Party</a>
+        <a href="salon.html">The Salon</a>
+        <a href="team.html">Team</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Visit</a>
+      </nav>
+      <a class="btn btn-primary header-book" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book now</a>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="hero" id="top">
+      <div class="hero-photo">
+        <picture>
+  <source type="image/webp" srcset="images/hero-wall-800.webp 800w, images/hero-wall-1200.webp 1200w, images/hero-wall-1800.webp 1800w, images/hero-wall.webp 2560w" sizes="100vw">
+  <img src="images/hero-wall-800.jpg" srcset="images/hero-wall-800.jpg 800w, images/hero-wall-1200.jpg 1200w, images/hero-wall-1800.jpg 1800w, images/hero-wall.jpg 2560w" sizes="100vw" width="2560" height="1314" alt="The glowing K Beauty Lounge neon sign on the salon’s moss and grass wall" fetchpriority="high" decoding="sync">
+</picture>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <h1>Your hair day, lash day, <em class="glow">glow</em> day.</h1>
+          <p class="sub">Warminster’s prettiest little lounge.</p>
+        <div class="visit-pills">
+          <a class="pill pill-secondary" href="#first-visit">New here? Plan your first visit</a>
+          <a class="pill pill-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Returning guest? Book online</a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="trust">
+        <p><strong>2026 Bucks Happening Best Of finalist</strong> for <a href="https://bucks.happeningmag.com/happeninglist/2026-beauty-hair-color-central-bucks/">Beauty: Hair Color, Central Bucks</a> and <a href="https://bucks.happeningmag.com/happeninglist/2026-beauty-lashes-and-brows/">Beauty: Lashes and Brows</a>.</p>
+        <p><a href="https://g.co/kgs/GJso9fX">Rated 4.8 on Google (105 reviews)</a>.</p>
+        <p>A deposit is required (the amount can vary). No refunds; less than 24 hours’ notice may require full payment. <a href="contact.html#policies">Policies</a>.</p>
+      </div>
+    </div>
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The work</p>
+          <h2>A closer look at what’s possible.</h2>
+        </div>
+        <div class="work-track" tabindex="0" aria-label="Client work, swipe to see more">
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-lash-4-400.webp 400w, images/gallery-lash-4-600.webp 600w, images/gallery-lash-4.webp 1050w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-lash-4-400.jpg" srcset="images/gallery-lash-4-400.jpg 400w, images/gallery-lash-4-600.jpg 600w, images/gallery-lash-4.jpg 1050w" sizes="(max-width: 700px) 75vw, 260px" width="1050" height="1400" alt="Client after a lash service, close-up" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Lash extensions, close-up</span>
+            <a class="credit" href="team.html#kayla">Lashes by Kayla</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-lash-1-400.webp 400w, images/gallery-lash-1-600.webp 600w, images/gallery-lash-1.webp 1050w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-lash-1-400.jpg" srcset="images/gallery-lash-1-400.jpg 400w, images/gallery-lash-1-600.jpg 600w, images/gallery-lash-1.jpg 1050w" sizes="(max-width: 700px) 75vw, 260px" width="1050" height="1400" alt="Client after a lash service" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Full lash set</span>
+            <a class="credit" href="team.html#kayla">Lashes by Kayla</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-lash-2-400.webp 400w, images/gallery-lash-2-600.webp 600w, images/gallery-lash-2.webp 1050w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-lash-2-400.jpg" srcset="images/gallery-lash-2-400.jpg 400w, images/gallery-lash-2-600.jpg 600w, images/gallery-lash-2.jpg 1050w" sizes="(max-width: 700px) 75vw, 260px" width="1050" height="1400" alt="Client with a short bob after a lash service" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Lash extensions</span>
+            <a class="credit" href="team.html#kayla">Lashes by Kayla</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-lash-3-400.webp 400w, images/gallery-lash-3-600.webp 600w, images/gallery-lash-3.webp 1050w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-lash-3-400.jpg" srcset="images/gallery-lash-3-400.jpg 400w, images/gallery-lash-3-600.jpg 600w, images/gallery-lash-3.jpg 1050w" sizes="(max-width: 700px) 75vw, 260px" width="1050" height="1400" alt="Client smiling after a lash service" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Full lash set</span>
+            <a class="credit" href="team.html#kayla">Lashes by Kayla</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-pink-bob-400.webp 400w, images/gallery-hair-pink-bob-600.webp 600w, images/gallery-hair-pink-bob.webp 1052w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-pink-bob-400.jpg" srcset="images/gallery-hair-pink-bob-400.jpg 400w, images/gallery-hair-pink-bob-600.jpg 600w, images/gallery-hair-pink-bob.jpg 1052w" sizes="(max-width: 700px) 75vw, 260px" width="1052" height="1400" alt="Short pink and purple bob" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Pink and purple bob</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-balayage-400.webp 400w, images/gallery-hair-balayage-600.webp 600w, images/gallery-hair-balayage.webp 960w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-balayage-400.jpg" srcset="images/gallery-hair-balayage-400.jpg 400w, images/gallery-hair-balayage-600.jpg 600w, images/gallery-hair-balayage.jpg 960w" sizes="(max-width: 700px) 75vw, 260px" width="960" height="1199" alt="Soft balayage waves, a finished hair service at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Soft balayage waves</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-copper-400.webp 400w, images/gallery-hair-copper-600.webp 600w, images/gallery-hair-copper.webp 902w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-copper-400.jpg" srcset="images/gallery-hair-copper-400.jpg 400w, images/gallery-hair-copper-600.jpg 600w, images/gallery-hair-copper.jpg 902w" sizes="(max-width: 700px) 75vw, 260px" width="902" height="1200" alt="Long copper waves" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Copper waves</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-red-curls-400.webp 400w, images/gallery-hair-red-curls-600.webp 600w, images/gallery-hair-red-curls.webp 902w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-red-curls-400.jpg" srcset="images/gallery-hair-red-curls-400.jpg 400w, images/gallery-hair-red-curls-600.jpg 600w, images/gallery-hair-red-curls.jpg 902w" sizes="(max-width: 700px) 75vw, 260px" width="902" height="1200" alt="Copper red curls" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Copper red curls</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-orange-bob-400.webp 400w, images/gallery-hair-orange-bob-600.webp 600w, images/gallery-hair-orange-bob.webp 1052w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-orange-bob-400.jpg" srcset="images/gallery-hair-orange-bob-400.jpg 400w, images/gallery-hair-orange-bob-600.jpg 600w, images/gallery-hair-orange-bob.jpg 1052w" sizes="(max-width: 700px) 75vw, 260px" width="1052" height="1400" alt="Bright copper bob" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Bright copper bob</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-blonde-400.webp 400w, images/gallery-hair-blonde-600.webp 600w, images/gallery-hair-blonde.webp 1052w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-blonde-400.jpg" srcset="images/gallery-hair-blonde-400.jpg 400w, images/gallery-hair-blonde-600.jpg 600w, images/gallery-hair-blonde.jpg 1052w" sizes="(max-width: 700px) 75vw, 260px" width="1052" height="1400" alt="Blonde highlights, viewed from behind" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Blonde highlights</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-brunette-400.webp 400w, images/gallery-hair-brunette-600.webp 600w, images/gallery-hair-brunette.webp 1048w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-brunette-400.jpg" srcset="images/gallery-hair-brunette-400.jpg 400w, images/gallery-hair-brunette-600.jpg 600w, images/gallery-hair-brunette.jpg 1048w" sizes="(max-width: 700px) 75vw, 260px" width="1048" height="1400" alt="Brunette hair with highlights" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Brunette highlights</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        <figure class="work-card">
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-updo-400.webp 400w, images/gallery-hair-updo-600.webp 600w, images/gallery-hair-updo.webp 1052w" sizes="(max-width: 700px) 75vw, 260px">
+  <img src="images/gallery-hair-updo-400.jpg" srcset="images/gallery-hair-updo-400.jpg 400w, images/gallery-hair-updo-600.jpg 600w, images/gallery-hair-updo.jpg 1052w" sizes="(max-width: 700px) 75vw, 260px" width="1052" height="1400" alt="A formal updo with a gold hairpiece, styled at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+          <figcaption>
+            <span class="look">Formal updo</span>
+            <a class="credit" href="team.html#karina">Hair by Karina</a>
+          </figcaption>
+        </figure>
+        </div>
+        <p style="margin-top:24px"><a class="pill pill-primary" href="gallery.html">See full gallery</a></p>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="team-tease">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The artists</p>
+          <h2>Book with your stylist.</h2>
+          <p class="section-intro">Kayla, Karina, Chloe, and Lilly — the current team, as confirmed on 1 Dec 2026. Personal Instagram handles are not listed yet. Each booking button opens Square, where you can choose your artist.</p>
+        </div>
+        <div class="stylist-grid">
+          <article class="stylist" id="stylist-kayla">
+            <picture>
+  <source type="image/webp" srcset="images/team-kayla-400.webp 400w, images/team-kayla-600.webp 600w, images/team-kayla.webp 667w" sizes="(max-width: 700px) 46vw, 22vw">
+  <img src="images/team-kayla-400.jpg" srcset="images/team-kayla-400.jpg 400w, images/team-kayla-600.jpg 600w, images/team-kayla.jpg 667w" sizes="(max-width: 700px) 46vw, 22vw" width="667" height="1000" alt="Kayla Kehler, co-owner of K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+            <h3>Kayla Kehler</h3>
+            <p class="role">Co-owner · lashes and skin</p>
+            <div class="stylist-actions">
+              <a class="btn btn-secondary" href="team.html#kayla">Meet Kayla</a>
+              <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book with Kayla</a>
+            </div>
+          </article>
+          <article class="stylist" id="stylist-karina">
+            <picture>
+  <source type="image/webp" srcset="images/team-karina-400.webp 400w, images/team-karina-600.webp 600w, images/team-karina.webp 667w" sizes="(max-width: 700px) 46vw, 22vw">
+  <img src="images/team-karina-400.jpg" srcset="images/team-karina-400.jpg 400w, images/team-karina-600.jpg 600w, images/team-karina.jpg 667w" sizes="(max-width: 700px) 46vw, 22vw" width="667" height="1000" alt="Karina Kehler, co-owner and master stylist at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+            <h3>Karina Kehler</h3>
+            <p class="role">Co-owner, master stylist</p>
+            <div class="stylist-actions">
+              <a class="btn btn-secondary" href="team.html#karina">Meet Karina</a>
+              <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book with Karina</a>
+            </div>
+          </article>
+          <article class="stylist" id="stylist-chloe">
+            <picture>
+  <source type="image/webp" srcset="images/team-chloe-400.webp 400w, images/team-chloe-600.webp 600w, images/team-chloe.webp 900w" sizes="(max-width: 700px) 46vw, 22vw">
+  <img src="images/team-chloe-400.jpg" srcset="images/team-chloe-400.jpg 400w, images/team-chloe-600.jpg 600w, images/team-chloe.jpg 900w" sizes="(max-width: 700px) 46vw, 22vw" width="900" height="1200" alt="Chloe McGuigan, junior stylist at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+            <h3>Chloe McGuigan</h3>
+            <p class="role">Junior stylist</p>
+            <div class="stylist-actions">
+              <a class="btn btn-secondary" href="team.html#chloe">Meet Chloe</a>
+              <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book with Chloe</a>
+            </div>
+          </article>
+          <article class="stylist" id="stylist-lilly">
+            <picture>
+  <source type="image/webp" srcset="images/team-lilly-400.webp 400w, images/team-lilly-600.webp 600w, images/team-lilly.webp 575w" sizes="(max-width: 700px) 46vw, 22vw">
+  <img src="images/team-lilly-400.jpg" srcset="images/team-lilly-400.jpg 400w, images/team-lilly-600.jpg 600w, images/team-lilly.jpg 575w" sizes="(max-width: 700px) 46vw, 22vw" width="575" height="876" alt="Lilly Ramos, licensed skin therapist at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+            <h3>Lilly Ramos</h3>
+            <p class="role">Skin therapist · brows and facials</p>
+            <div class="stylist-actions">
+              <a class="btn btn-secondary" href="team.html#lilly">Meet Lilly</a>
+              <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book with Lilly</a>
+            </div>
+          </article>
+        </div>
+        <p style="margin-top:24px"><a class="btn btn-secondary" href="team.html">About the team</a></p>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="services-tease">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The menu</p>
+          <h2>What we do</h2>
+          <p class="section-intro">Prices and times are from the salon’s live Square booking menu (1 Dec 2026). Extra length charges may apply on some hair services.</p>
+        </div>
+        <div class="svc-grid">
+          <a class="svc-card" href="services.html#hair">
+            <picture>
+  <source type="image/webp" srcset="images/salon-hair-stations.webp 1600w, images/salon-hair-stations-1200.webp 1200w, images/salon-hair-stations-800.webp 800w" sizes="(max-width: 700px) 100vw, 50vw">
+  <img src="images/salon-hair-stations-1200.jpg" srcset="images/salon-hair-stations.jpg 1600w, images/salon-hair-stations-1200.jpg 1200w, images/salon-hair-stations-800.jpg 800w" sizes="(max-width: 700px) 100vw, 50vw" width="1600" height="900" alt="The hair stations at K Beauty Lounge: three black quilted chairs, LED mirrors, a checkered floor, and a barn door" loading="lazy" decoding="async">
+</picture>
+            <h3>Hair</h3>
+            <p class="meta">From $25 · 15 min–4 hr 30 min</p>
+          </a>
+          <a class="svc-card" href="services.html#lashes">
+            <picture>
+  <source type="image/webp" srcset="images/hero-neon-800.webp 800w, images/hero-neon-1400.webp 1400w, images/hero-neon.webp 2000w" sizes="(max-width: 700px) 100vw, 50vw">
+  <img src="images/hero-neon-800.jpg" srcset="images/hero-neon-800.jpg 800w, images/hero-neon-1400.jpg 1400w, images/hero-neon.jpg 2000w" sizes="(max-width: 700px) 100vw, 50vw" width="2000" height="1125" alt="Gold neon sign reading Yay! It’s Lash Day on an ivy and pink wisteria wall at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+            <h3>Lashes</h3>
+            <p class="meta">New sets from $150 · Fills from $35</p>
+          </a>
+          <a class="svc-card plain" href="services.html#brows">
+            <h3>Brows</h3>
+            <p class="meta">From $26 · 20 min–1 hr</p>
+          </a>
+          <a class="svc-card" href="services.html#skin">
+            <picture>
+  <source type="image/webp" srcset="images/salon-facial-room.webp 1600w, images/salon-facial-room-1200.webp 1200w, images/salon-facial-room-800.webp 800w" sizes="(max-width: 700px) 100vw, 50vw">
+  <img src="images/salon-facial-room-1200.jpg" srcset="images/salon-facial-room.jpg 1600w, images/salon-facial-room-1200.jpg 1200w, images/salon-facial-room-800.jpg 800w" sizes="(max-width: 700px) 100vw, 50vw" width="1600" height="900" alt="The facial room at K Beauty Lounge, with a client under a steamer, a Less stress more facials wall decal, a white arched cabinet, and a fluffy rug" loading="lazy" decoding="async">
+</picture>
+            <h3>Skin</h3>
+            <p class="meta">From $12 · Facial $90</p>
+          </a>
+          <a class="svc-card plain" href="services.html#makeup">
+            <h3>Makeup</h3>
+            <p class="meta">Makeup Application $85 · 1 hr 20 min</p>
+          </a>
+          <a class="svc-card plain" href="bridal.html">
+            <h3>Bridal &amp; Party</h3>
+            <p class="meta">Weddings are inquiry · Party packages not in Square yet</p>
+          </a>
+        </div>
+        <p style="margin-top:24px"><a class="btn btn-secondary" href="services.html">See all services</a></p>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="first-visit">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker">Your first visit</p>
+          <h2>Come early. Sit a minute.</h2>
+          <p>New here? Here’s what to expect. A deposit is required (the amount can vary — Square lists a $25 default, and some hair services ask $30 or $50). No refunds; less than 24 hours’ notice may require full payment. <a href="contact.html#policies">Full policies</a>.</p>
+          <p>The lounge has <strong>free coffee, refreshments, and snacks</strong>. Parking notes are still to be confirmed.</p>
+          <div class="hero-actions" style="margin-top:28px">
+            <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book your first visit</a>
+            <a class="btn btn-secondary" href="sms:+12159308252?body=Hi%20K%20Beauty%20Lounge%2C%20I%27m%20checking%20on%20same-day%20openings.">Text us</a>
+          </div>
+        </div>
+        <div>
+          <p>Come a little early, settle in, and we’ll take it from there. Same-day openings sometimes show up on the chalkboard — or just text us.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="lounge">
+      <div class="wrap lounge">
+        <figure>
+          <picture>
+  <source type="image/webp" srcset="images/salon-waiting.webp 1600w, images/salon-waiting-1200.webp 1200w, images/salon-waiting-800.webp 800w" sizes="(max-width: 700px) 100vw, 55vw">
+  <img src="images/salon-waiting-1200.jpg" srcset="images/salon-waiting.jpg 1600w, images/salon-waiting-1200.jpg 1200w, images/salon-waiting-800.jpg 800w" sizes="(max-width: 700px) 100vw, 55vw" width="1600" height="899" alt="The waiting area at K Beauty Lounge: pink chairs, a marble table, a We have openings chalkboard, a K Beauty banner, and a Bucks Happening Best Of finalist plaque" loading="lazy" decoding="async">
+</picture>
+          <figcaption class="fine" style="margin-top:8px">The lounge — pink chairs, a marble table, and a little time to settle in.</figcaption>
+        </figure>
+        <div>
+          <p class="kicker">The differentiator</p>
+          <h2>The Lounge</h2>
+          <p>Come early. Sit a minute. The waiting area has <strong>free coffee, refreshments, and snacks</strong> — a fact from the owners, and something clients have noticed.</p>
+          <ul class="perk-list">
+            <li>Free coffee, refreshments, and snacks</li>
+            <li>A chalkboard for same-day openings — or <a href="sms:+12159308252?body=Hi%20K%20Beauty%20Lounge%2C%20I%27m%20checking%20on%20same-day%20openings.">text us</a></li>
+            <li>Right on York Road in Warminster</li>
+          </ul>
+          <a class="btn btn-secondary" href="salon.html">Step inside</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="bridal-tease">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker">For the big days</p>
+          <h2>Bridal &amp; party</h2>
+          <p class="section-intro">Weddings are listed in Square as an inquiry — there isn’t a packaged bridal price in the booking menu yet. Formal hairstyles and Makeup Application are on the regular menu. Party packages were requested for this site, but they are not in Square yet, so nothing here is invented.</p>
+          <div class="hero-actions" style="margin-top:24px">
+            <a class="btn btn-primary" href="mailto:thekbeautylounge@gmail.com?subject=Bridal%20and%20party%20inquiry&body=Hi%20K%20Beauty%20Lounge%2C%0A%0AI%27d%20like%20to%20plan%20a%20bridal%20or%20party%20visit.%0A%0APreferred%20date%3A%0ANumber%20of%20people%3A%0AServices%20you%27re%20interested%20in%3A%0A%0AThank%20you%21">Plan your bridal party</a>
+            <a class="btn btn-secondary" href="sms:+12159308252?body=Hi%20K%20Beauty%20Lounge%2C%20I%27d%20like%20to%20plan%20a%20bridal%20or%20party%20visit.">Text an inquiry</a>
+            <a class="btn btn-secondary" href="bridal.html">What’s on the menu</a>
+          </div>
+        </div>
+        <figure>
+          <picture>
+  <source type="image/webp" srcset="images/gallery-hair-updo-400.webp 400w, images/gallery-hair-updo-600.webp 600w, images/gallery-hair-updo.webp 1052w" sizes="(max-width: 700px) 50vw, 25vw">
+  <img src="images/gallery-hair-updo-400.jpg" srcset="images/gallery-hair-updo-400.jpg 400w, images/gallery-hair-updo-600.jpg 600w, images/gallery-hair-updo.jpg 1052w" sizes="(max-width: 700px) 50vw, 25vw" width="1052" height="1400" alt="A formal updo with a gold hairpiece, styled at K Beauty Lounge" loading="lazy" decoding="async">
+</picture>
+        </figure>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Kind words</p>
+          <h2>From the chair</h2>
+          <p class="section-intro">These four reviews are copied from the current Square site. <a href="https://g.co/kgs/GJso9fX">Rated 4.8 on Google (105 reviews)</a>.</p>
+        </div>
+        <div class="reviews">
+          <blockquote>
+            <p>“100% My favorite salon ever!!!! The atmosphere is amazing every time! &amp; it’s the sweetest setup so up to date and beautiful in there. I first went hoping to be lighter and blonder, she wanted to get me there and protect my hair in the process which is amazing! She is so good she can tell the colors I had previous without telling her first! I added pictures below of my journey with Kbeauty lounge, don’t think about it just book because you won’t regret i”</p>
+            <footer>— Victalicia Rodriguez (quoted as published; the last line is cut off on the current site)</footer>
+          </blockquote>
+          <blockquote>
+            <p>“I absolutely love it here they’re so friendly and they make sure to do top quality work. Kayla is amazing with lashes even when you get a refill they still look like you didn’t need one. Karina is an amazing hair stylist she is amazing with reds and bright colors.”</p>
+            <footer>— Teresa H</footer>
+          </blockquote>
+          <blockquote>
+            <p>“1000% recommended!! Amazing service! I am super happy with how my hair was transformed! Definitely worth it!! And on top of everything i made new friends! Super friendly atmosphere! Family friendly! Thank you Karina, it was soo nice to meet some of your family members! And I can say we experience the 2024 eclipse at K Beauty Lounge”</p>
+            <footer>— Yahayra Quintero</footer>
+          </blockquote>
+          <blockquote>
+            <p>“LOVED IT ALL !! It was my first time at K beauty &amp; listen im super picky about my hair, I’ve had bad experiences with other hair stylist but my girl Karina delivered! She made me feel soooo good &amp; I just loved it, the vibes, the energy, everything was a great experience! They even fed my baby some snacks.”</p>
+            <footer>— Crystal Vega</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <div class="floor" aria-hidden="true"></div>
+
+    <section class="section" id="visit-tease">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="kicker">Come by</p>
+          <h2>Hours &amp; location</h2>
+          <p>
+            K Beauty Lounge<br>
+            240 York Rd, Unit A<br>
+            Warminster, PA 18974
+          </p>
+          <p>
+            <a href="tel:+12159308252">(215) 930-8252</a><br>
+            <a href="mailto:thekbeautylounge@gmail.com">thekbeautylounge@gmail.com</a>
+          </p>
+          <ul class="hours">
+            <li><span>Monday–Friday</span> <span>10am–9pm</span></li>
+            <li><span>Saturday</span> <span>10am–7pm</span></li>
+            <li><span>Sunday</span> <span>See note</span></li>
+          </ul>
+          <p class="caution">Monday–Saturday hours come from both the salon’s Square booking profile and a hours graphic on the current site. Sunday does not agree across sources: Square lists 10am–6pm, that graphic says by appointment only, and Google lists 10am–5pm. We’ll lock this once the owners confirm. We don’t have confirmed parking notes yet.</p>
+          <p style="margin-top:20px">
+            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=240+York+Rd+Unit+A+Warminster+PA+18974">Get directions</a>
+            <a class="btn btn-secondary" href="contact.html">Contact &amp; policies</a>
+          </p>
+        </div>
+        <div>
+          <iframe title="Map of K Beauty Lounge at 240 York Road, Unit A, Warminster" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;min-height:280px;border:0;border-radius:8px;background:#e4d6ca" src="https://maps.google.com/maps?q=240%20York%20Rd%20Unit%20A%20Warminster%20PA%2018974&amp;z=16&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <h2>Ready when you are.</h2>
+        <p>Book online, text us about same-day openings, or send a gift card.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book your appointment</a>
+          <a class="btn btn-ghost" href="sms:+12159308252?body=Hi%20K%20Beauty%20Lounge%2C%20I%27m%20checking%20on%20same-day%20openings.">Text us for same-day openings</a>
+          <a class="btn btn-ghost" href="https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order">Buy a gift card</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="bridal.html">Bridal &amp; Party</a>
+        <a href="salon.html">The Salon</a>
+        <a href="team.html">Team</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Visit</a>
+        <a href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book now</a>
+      </nav>
+      <p>K Beauty Lounge · 240 York Rd, Unit A, Warminster, PA 18974 · <a href="tel:+12159308252">(215) 930-8252</a> · <a href="mailto:thekbeautylounge@gmail.com">thekbeautylounge@gmail.com</a></p>
+      <p>Demo preview only. Not the live website. Photos are the salon’s own, credited in LICENSES.txt.</p>
+      <p class="credits">A 2.9% surcharge for credit or debit is listed in the Square booking fees. Sunday hours are omitted from structured data until the salon confirms them.</p>
+    </div>
+  </footer>
+  <div class="bookbar" aria-label="Quick booking">
+    <a class="btn btn-primary" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book now</a>
+    <a class="btn btn-secondary" href="sms:+12159308252?body=Hi%20K%20Beauty%20Lounge%2C%20I%27m%20checking%20on%20same-day%20openings.">Text for openings</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

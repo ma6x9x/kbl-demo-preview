@@ -1,0 +1,65 @@
+K Beauty Lounge demo (site-v2) — asset credits
+All photos are the salon’s own (Square site / Square Appointments, or sent by Kolby). Used with permission of the owners for this unpublished demo.
+
+FONTS
+- Fraunces (roman and italic variable cuts, latin + latin-ext), designed by Undercase Type.
+  Source: Google Fonts / fonts.gstatic.com, retrieved 1 Dec 2026.
+  License: SIL Open Font License 1.1 — https://openfontlicense.org
+- Figtree (variable cut, latin + latin-ext), designed by Erik Kennedy.
+  Source: Google Fonts / fonts.gstatic.com, retrieved 1 Dec 2026.
+  License: SIL Open Font License 1.1 — https://openfontlicense.org
+
+LOGO AND TEAM
+- images/logo.jpg, logo.webp, favicon.png — salon logo from the Square site.
+- images/team-kayla.*, team-karina.*, team-chloe.*, team-lilly.* — staff portraits from the Square site / owner-supplied photos, cropped only.
+- images/about-duo.* — owners’ photo from the Square site (copied; unused on v2 pages as of this pass).
+
+CLIENT WORK (gallery)
+- images/gallery-lash-1…4.*, gallery-hair-*.* — client work from the salon’s Square site, compressed only.
+
+SALON INTERIORS (Kolby, 1 Dec 2026)
+Originals left untouched in /workspace/web-studio/k-beauty-lounge/source/kolby/.
+Before / after / compare files: source/kolby/edits/.
+
+- images/hero-wall.jpg, .webp, -1800, -1200, -800
+  Source: high-resolution crop of the “K Beauty Lounge” neon on the moss/grass wall,
+  from source/staff/anna.jpg (4284×5712). Crop is the top 38.5% of the frame — sign and
+  wall only, no person. Master: source/kolby/edits/hero-moss-wall-master.jpg (4284×2199).
+  Used as the home-page hero, shown at the photo’s natural wide aspect so the full sign stays visible.
+  Treatment: crop and compression only.
+
+- images/hero-neon.jpg, .webp, -1400, -800
+  Source: lash-neon-wall.jpg (close-up of the “Yay! It’s Lash Day” neon on the ivy and wisteria wall).
+  Used on the Home Lashes card and as the Lashes section image on Services.
+  Edits: brighten, color-correct, and luminance level only. No layout or decor changes.
+
+- images/salon-lash-room.jpg, .webp, -1200, -800
+  Source: lash-room.jpg (three lash beds, pink curtains, ivy and wisteria wall, neon).
+  Used on Home (Lashes card), Services (Lashes), and The Salon.
+  Edits: brighten, color-correct, and level only.
+
+- images/salon-facial-room.jpg, .webp, -1200, -800
+  Source: facial-room.jpg (client under the steamer, “less stress more facials” decal, white arched cabinet, fluffy rug).
+  Used on Home (Skin card), Services (Skin), and The Salon.
+  Edits: brighten, color-correct, and level only.
+
+- images/salon-waiting.jpg, .webp, -1200, -800
+  Source: waiting-area.jpg (pink chairs, marble table, chalkboard, K Beauty banner, Bucks Happening plaque).
+  Used on Home (The Lounge) and The Salon.
+  Edits: mild wide-angle lens correction, then brighten, color-correct, and level. Room layout unchanged.
+
+- images/salon-hair-stations.jpg, .webp, -1200, -800
+  Source: 17d5eef5c03c9878cffbeb3842ebe490b62001619c043a435ca91831fb2fc5dc.jpg
+  Existing v1 edit reused (brighten and color-correct only).
+  Used on Home (Hair card), Services (Hair), and The Salon.
+
+NOT USED
+- lash-prints-mockup.jpg — looks like a stock mockup of framed lash prints, not a photo of the salon. Skipped (accent-only or skip, per brief).
+- A window-bed photo was requested earlier but never synced.
+
+GIFT CARDS
+Buy a gift card points to the salon’s Square eGift page:
+https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order
+
+LASH MOSAIC CROPS
+- images/mosaic-lash-*.* — close-up crops of gallery-lash-1…4 (client work from the Square site, Esthetician Kayla page). Crop and compression only.
