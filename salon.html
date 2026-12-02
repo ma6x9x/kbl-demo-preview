@@ -7,30 +7,9 @@
   <meta name="description" content="Step inside K Beauty Lounge in Warminster: the lounge, hair studio, lash room, and facial room.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="images/favicon.png" type="image/png">
-  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/cormorant-n500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <style>:root{--color-bg:#F6EFE8;--color-surface:#FFF8F2;--color-text:#14110F;--color-moss:#14231C;--color-accent:#F4B8C5;--color-accent-text:#14110F;--color-border:#E4D6CA;--color-focus:#7A3548;--font-display:"Fraunces","Times New Roman",serif;--font-body:"Figtree",system-ui,sans-serif;--size-display:clamp(2.4rem,6.5vw,4.2rem);--header-h:4.25rem;--banner-h:2.35rem;--bookbar-h:0px;--radius-pill:999px;--radius-md:16px;--offset:4px 4px 0 #14231C;--max:1180px}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--font-body);font-size:1.125rem;line-height:1.6;color:var(--color-text);background:var(--color-bg)}
-img{max-width:100%;height:auto;display:block}
-.skip{position:absolute;left:12px;top:12px;z-index:1000;background:var(--color-text);color:#fff;padding:8px 14px;transform:translateY(-150%)}
-.skip:focus{transform:none}
-.demo-banner{background:var(--color-moss);color:#F6EFE8;font-size:.8125rem;text-align:center;padding:.45rem 1rem;min-height:var(--banner-h)}
-.header{position:sticky;top:0;z-index:40;background:var(--color-bg);border-bottom:1px solid var(--color-border)}
-.header-inner{max-width:1280px;margin:0 auto;min-height:var(--header-h);display:flex;align-items:center;gap:16px;padding:0 20px}
-.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--color-moss);font-family:var(--font-display);font-style:italic;font-weight:600;font-size:1.2rem}
-.wordmark img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--color-moss)}
-.nav{display:none}
-.nav-toggle{margin-left:auto;background:var(--color-surface);border:2px solid var(--color-moss);color:var(--color-moss);border-radius:var(--radius-pill);min-height:44px;padding:0 16px;font:inherit;font-weight:600;box-shadow:3px 3px 0 var(--color-moss)}
-.btn,.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--radius-pill);font-family:var(--font-body);font-weight:600;font-size:1rem;text-decoration:none;border:2px solid var(--color-moss);box-shadow:var(--offset)}
-.btn-primary,.pill-primary{background:var(--color-accent);color:var(--color-accent-text)}
-.btn-secondary,.pill-secondary{background:var(--color-surface);color:var(--color-moss)}
-.glow{font-family:var(--font-display);font-style:italic;font-weight:600;color:var(--color-moss);text-shadow:0 0 10px rgba(244,184,197,.55),0 0 22px rgba(255,248,242,.45)}
-@media(max-width:899px){body{--bookbar-h:72px;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--color-bg);border-top:1px solid var(--color-border)}.bookbar .btn{flex:1}}
-@media(min-width:900px){.nav{display:flex;align-items:center;gap:18px;margin-left:auto}.nav a{color:var(--color-text);text-decoration:none;font-size:.95rem;font-weight:500;padding:8px 0}.nav-toggle{display:none}.bookbar{display:none}}</style>
-  <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="style.css"></noscript>
+  <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,15 +51,11 @@ img{max-width:100%;height:auto;display:block}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="demo-banner"><strong>Demo preview</strong> — this is not the live K Beauty Lounge site. Nothing has been published.</div>
+    <div class="demo-banner"><strong>Demo preview</strong> — this is not the live K Beauty Lounge site. Nothing has been published.</div>
   <header class="header">
     <div class="header-inner">
-      <a class="wordmark" href="index.html">
-        <img src="images/logo-72.jpg" srcset="images/logo-72.jpg 72w, images/logo-96.jpg 96w, images/logo.jpg 400w" sizes="36px" width="400" height="400" alt="">
-        <span>K Beauty Lounge</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
-      <nav class="nav" id="site-nav" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="K Beauty Lounge, home"><img src="images/logo/logo-header.png" srcset="images/logo/logo-header.png 1x, images/logo/logo-header@2x.png 2x" width="113" height="64" alt="K Beauty Lounge"></a>
+      <nav class="nav" aria-label="Primary">
         <a href="services.html">Services</a>
         <a href="bridal.html">Bridal &amp; Party</a>
         <a href="salon.html" aria-current="page">The Salon</a>
@@ -89,8 +64,42 @@ img{max-width:100%;height:auto;display:block}
         <a href="contact.html">Visit</a>
       </nav>
       <a class="btn btn-primary header-book" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book now</a>
+      <a class="icon-btn only-mobile" href="tel:+12159308252" aria-label="Call K Beauty Lounge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+      <a class="icon-btn only-mobile" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services" aria-label="Book an appointment online"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></a>
+      <button class="icon-btn only-mobile menu-open" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a class="brand" href="index.html" aria-label="K Beauty Lounge, home"><img src="images/logo/logo-header.png" srcset="images/logo/logo-header.png 1x, images/logo/logo-header@2x.png 2x" width="113" height="64" alt="K Beauty Lounge"></a>
+        <a class="menu-book" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book</a>
+        <button class="icon-btn menu-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      </div>
+      <p class="menu-label">Explore</p>
+      <ul class="menu-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="bridal.html">Bridal &amp; Party</a></li>
+        <li><a href="salon.html" aria-current="page">The Salon</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Visit</a></li>
+        <li><a href="https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order">Gift Cards</a></li>
+      </ul>
+      <hr class="menu-rule">
+      <div class="menu-visit">
+        <p class="menu-label">Visit</p>
+        <p>240 York Rd, Unit A<br>Warminster, PA 18974</p>
+        <p><a href="tel:+12159308252">(215) 930-8252</a></p>
+        <ul class="menu-hours">
+          <li><span>Mon–Fri</span> <span>10am–9pm</span></li>
+          <li><span>Saturday</span> <span>10am–7pm</span></li>
+          <li><span>Sunday</span> <span>To be confirmed</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
   <main id="main">
 
     <section class="section" style="padding-bottom:24px">
@@ -119,7 +128,6 @@ img{max-width:100%;height:auto;display:block}
       </div>
     </section>
 
-    <div class="floor" aria-hidden="true"></div>
 
     <section class="room" id="hair-studio">
       <div class="wrap room-grid reverse">
@@ -138,7 +146,6 @@ img{max-width:100%;height:auto;display:block}
       </div>
     </section>
 
-    <div class="floor" aria-hidden="true"></div>
 
     <section class="room" id="lash-room">
       <div class="wrap room-grid">
@@ -157,7 +164,6 @@ img{max-width:100%;height:auto;display:block}
       </div>
     </section>
 
-    <div class="floor" aria-hidden="true"></div>
 
     <section class="room" id="facial-room">
       <div class="wrap room-grid reverse">
@@ -180,6 +186,7 @@ img{max-width:100%;height:auto;display:block}
   </main>
   <footer class="footer">
     <div class="footer-inner">
+      <a class="footer-logo" href="index.html" aria-label="K Beauty Lounge, home"><img src="images/logo/logo-header.png" srcset="images/logo/logo-header.png 1x, images/logo/logo-header@2x.png 2x" width="113" height="64" alt="K Beauty Lounge"></a>
       <nav class="footer-nav" aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
@@ -188,10 +195,11 @@ img{max-width:100%;height:auto;display:block}
         <a href="team.html">Team</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Visit</a>
+        <a href="https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order">Gift cards</a>
         <a href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book now</a>
       </nav>
       <p>K Beauty Lounge · 240 York Rd, Unit A, Warminster, PA 18974 · <a href="tel:+12159308252">(215) 930-8252</a> · <a href="mailto:thekbeautylounge@gmail.com">thekbeautylounge@gmail.com</a></p>
-      <p>Demo preview only. Not the live website. Photos are the salon’s own, credited in LICENSES.txt.</p>
+      <p>Demo preview only. Not the live website. Photos are the salon’s own (the home hero is AI-generated, provided by Kolby), credited in LICENSES.txt.</p>
       <p class="credits">A 2.9% surcharge for credit or debit is listed in the Square booking fees. Sunday hours are omitted from structured data until the salon confirms them.</p>
     </div>
   </footer>

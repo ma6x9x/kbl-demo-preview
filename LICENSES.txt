@@ -2,9 +2,10 @@ K Beauty Lounge demo (site-v2) — asset credits
 All photos are the salon’s own (Square site / Square Appointments, or sent by Kolby). Used with permission of the owners for this unpublished demo.
 
 FONTS
-- Fraunces (roman and italic variable cuts, latin + latin-ext), designed by Undercase Type.
-  Source: Google Fonts / fonts.gstatic.com, retrieved 1 Dec 2026.
+- Cormorant Garamond (400, 500, 600, italic 400 and 500; latin subset), designed by Christian Thalmann (Catharsis Fonts).
+  Source: Google Fonts / fonts.gstatic.com, retrieved 2 Dec 2026. Subset to Latin with fonttools.
   License: SIL Open Font License 1.1 — https://openfontlicense.org
+  (Fraunces, used in the earlier Soft Garden version, was removed from this build.)
 - Figtree (variable cut, latin + latin-ext), designed by Erik Kennedy.
   Source: Google Fonts / fonts.gstatic.com, retrieved 1 Dec 2026.
   License: SIL Open Font License 1.1 — https://openfontlicense.org
@@ -63,3 +64,15 @@ https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order
 
 LASH MOSAIC CROPS
 - images/mosaic-lash-*.* — close-up crops of gallery-lash-1…4 (client work from the Square site, Esthetician Kayla page). Crop and compression only.
+
+HOME HERO (2 Dec 2026)
+- images/hero-flatlay-800.*, hero-flatlay-1152.* — AI-GENERATED image (a flat lay of salon tools on white satin), provided by Kolby.
+  It is not a photo of the salon. Master: source/kolby/dec2/hero-flatlay-clean.jpg.
+  Original from Kolby: source/kolby/dec2/hero-generated-flatlay.jpg (AI-generated, with the words “K BEAUTY LOUNGE / WARMINSTER, PA / HAIR • LASHES • SKIN • MAKEUP” baked in).
+  The clean copy is a second AI pass over that original asking only to remove the baked-in text (an AI edit, not a pixel-exact retouch: tools are the same
+  but small details differ slightly, and it was upscaled from 864x1152 to 1152x1536). The words are live HTML text on the page.
+  Replace with a real photo when one is available.
+
+LOGO (2 Dec 2026)
+- images/logo/logo-header.png, logo-header@2x.png, logo-faded-full.png — Kolby’s official logo (source/kolby/dec2/logo.jpg) cut out to a transparent PNG,
+  with the pink K lightened to #F3D3DF. Black script, frame and LOUNGE are unchanged (the header sizes have a slightly thickened stroke so the thin frame holds up small).
