@@ -312,3 +312,7 @@ body.nav-open .menu{visibility:visible;opacity:1;transform:none}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .menu{transform:none}
 }
+
+/* service photo pairs (services page) */
+.svc-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:34rem;margin:24px 0 8px}
+.svc-photos img{width:100%;aspect-ratio:3/4;object-fit:cover}

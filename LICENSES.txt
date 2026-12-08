@@ -76,3 +76,9 @@ HOME HERO (2 Dec 2026)
 LOGO (2 Dec 2026)
 - images/logo/logo-header.png, logo-header@2x.png, logo-faded-full.png — Kolby’s official logo (source/kolby/dec2/logo.jpg) cut out to a transparent PNG,
   with the pink K lightened to #F3D3DF. Black script, frame and LOUNGE are unchanged (the header sizes have a slightly thickened stroke so the thin frame holds up small).
+
+REAL CLIENT PHOTOS FROM KOLBY (Dec 8 2026)
+Provided by Kolby Kehler from K Beauty Lounge, Dec 8 2026; real client work.
+Originals copied untouched to source/kolby/dec8-incoming/<group>/. Treatment: EXIF orientation, crop, resize, WebP/JPEG compression only. No retouching, no AI edits. Script: source/process_dec8.py.
+- Makeup (source/kolby/dec8-incoming/makeup/makeup-01.jpg): images/gallery-makeup-01*.* (gallery, Bridal & Events) and images/card-bridal*.* (home Bridal & Party card). Cropped to remove a bystander at the left edge.
+- Brows, wax and lamination (source/kolby/dec8-incoming/brows/brows-01..02.jpg): images/gallery-brows-01..02*.*, images/card-brows*.* (home Brows card). Used in the gallery and the Services page Brows section.
