@@ -333,3 +333,6 @@ body.nav-open .menu{visibility:visible;opacity:1;transform:none}
 .reel-card .look{display:block;font-family:var(--font-display);font-style:italic;font-size:1.1rem;line-height:1.2}
 .reel-card .credit{display:block;font-size:.85rem;color:var(--muted)}
 @media(min-width:700px){.svc-photos-3{grid-template-columns:repeat(3,1fr)}}
+/* dec12 fix: ghost button on the light lash mosaic was white-on-cream */
+.mosaic-actions .btn-ghost{color:var(--ink);border-color:var(--ink)}
+.mosaic-actions .btn-ghost:hover{background:var(--ink);color:#fff}
