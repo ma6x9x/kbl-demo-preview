@@ -82,3 +82,15 @@ Provided by Kolby Kehler from K Beauty Lounge, Dec 8 2026; real client work.
 Originals copied untouched to source/kolby/dec8-incoming/<group>/. Treatment: EXIF orientation, crop, resize, WebP/JPEG compression only. No retouching, no AI edits. Script: source/process_dec8.py.
 - Makeup (source/kolby/dec8-incoming/makeup/makeup-01.jpg): images/gallery-makeup-01*.* (gallery, Bridal & Events) and images/card-bridal*.* (home Bridal & Party card). Cropped to remove a bystander at the left edge.
 - Brows, wax and lamination (source/kolby/dec8-incoming/brows/brows-01..02.jpg): images/gallery-brows-01..02*.*, images/card-brows*.* (home Brows card). Used in the gallery and the Services page Brows section.
+
+REAL CLIENT PHOTOS, DEC 12 2026 (Drive import)
+Provided by Kolby Kehler from K Beauty Lounge's Drive and Instagram, Dec 12 2026, real client work.
+49 files from Kolby's ShipStack HQ Google Drive (folders: bridal 10, hair 14, eyebrows 8, lashes 12, facials 5). Originals (HEIC/JPG/PNG, untouched) are in source/kolby/dec12-drive/<folder>/<folder>-NN.<ext>; upright JPEG copies in source/kolby/dec12-drive/_jpeg/; original Drive file names in source/kolby/dec12-drive/ORIGINAL-NAMES.json.
+Treatment: EXIF orientation, rotating sideways shots upright, crop, resize, WebP/JPEG compression only. No retouching, no AI edits. Script: source/process_dec12.py; list, alt text and crops: source/dec12_manifest.py.
+- images/d12-<folder>-NN*.*: gallery and Services photos (the Hair ones carry no artist credit; the artist is unknown).
+- images/card-lashes*.*, card-skin*.*: home Lashes and Skin cards (crops of lashes-12 and facials-04).
+- images/d12-lash-tips*.*: the salon's own "3 fun facts about your lash extensions" Instagram graphic (source/kolby/dec12-incoming/lashes/lash-facts-cropped.jpg).
+- images/d12-facial-benefits*.*: the salon's own Instagram graphic "5 benefits of keeping a scheduled facial routine" (source/kolby/dec12-incoming/facials/facials-01-a652bc50.jpg).
+- images/d12-reel-poster*.*: poster frame (t=9s) from Lilly's blackhead detox reel (@bylilly_beauty). The video is NOT hosted here; the thumbnail links to https://www.instagram.com/reel/DXrOi_UjRDl/ in a new tab.
+Skipped as duplicates of photos already on the site: bridal-07 (= makeup-01), eyebrows-03 (= brows-01), eyebrows-05 (= brows-02), hair-13 (= hair-12), lashes-05 (= lashes-04).
+Client consent for face photos has not been confirmed with the clients; this is an unpublished, noindex demo.
