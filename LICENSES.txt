@@ -94,3 +94,5 @@ Treatment: EXIF orientation, rotating sideways shots upright, crop, resize, WebP
 - images/d12-reel-poster*.*: poster frame (t=9s) from Lilly's blackhead detox reel (@bylilly_beauty). The video is NOT hosted here; the thumbnail links to https://www.instagram.com/reel/DXrOi_UjRDl/ in a new tab.
 Skipped as duplicates of photos already on the site: bridal-07 (= makeup-01), eyebrows-03 (= brows-01), eyebrows-05 (= brows-02), hair-13 (= hair-12), lashes-05 (= lashes-04).
 Client consent for face photos has not been confirmed with the clients; this is an unpublished, noindex demo.
+
+Dec 12 2026 design pass (v4): the same photos, re-cropped and given one light shared color grade (auto-levels, small warm lift). No retouching. Provided by Kolby Kehler from K Beauty Lounge's Drive and Instagram, real client work. Client consent for face photos is still to be confirmed by the salon.
