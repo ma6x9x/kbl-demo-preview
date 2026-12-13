@@ -347,3 +347,15 @@ h2.center,.section h2.center{margin-bottom:28px}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .menu{transform:none}
 }
+
+/* ===================== v5 hero re-pick (Dec 13) ===================== */
+/* new home hero is a light room photo: words sit on a soft light panel so the photo stays clear */
+.hero{align-items:flex-end}
+.hero::after{display:none}
+.hero-content{display:flex;flex-direction:column;align-items:center;padding-bottom:28px}
+.hero-content::before{content:none}
+.hero-title,.hero-place{color:var(--ink);text-shadow:none}
+.hero .btn{background:var(--ink);border-color:var(--ink);color:#fff}
+.hero img{object-position:50% 45%}
+.hero-panel{background:rgba(255,251,248,.84);padding:18px 26px 20px;display:flex;flex-direction:column;align-items:center;backdrop-filter:blur(2px)}
+.hero-panel .hero-place{margin-bottom:16px}
