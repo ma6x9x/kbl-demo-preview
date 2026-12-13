@@ -276,7 +276,7 @@ h2.center,.section h2.center{margin-bottom:28px}
 .people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 16px}
 .people figure{margin:0 0 12px}
 .people img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.people h3{margin:0;font-size:1.5rem}
+.people h2{margin:0;font-size:1.5rem}
 .people .role{font-size:.82rem;letter-spacing:.06em;color:var(--gold-text);font-weight:600;margin:4px 0 6px}
 .people .bio{font-size:.95rem;color:var(--muted)}
 
