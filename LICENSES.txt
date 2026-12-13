@@ -112,4 +112,4 @@ Dec 13 2026 home update (v6)
   - images/v6-card-bridal-*.*: lace edge of a bridal veil, pearls, makeup brush.
   - images/v6-card-makeup-*.*: eyeshadow palette, lipstick, makeup brush.
   - Generated sources: source/v6-gen/card-*.jpg. No brand names or text on the products.
-- Home reviews are real client reviews, quoted word for word, trimmed only at sentence ends; sources are linked on the page.
+- Home reviews are real client reviews from Google (one as shown on the salon’s Square site), quoted word for word, trimmed only at sentence ends; sources are linked on the page.
