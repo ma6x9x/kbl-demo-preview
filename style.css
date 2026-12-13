@@ -359,3 +359,65 @@ h2.center,.section h2.center{margin-bottom:28px}
 .hero img{object-position:50% 45%}
 .hero-panel{background:rgba(255,251,248,.84);padding:18px 26px 20px;display:flex;flex-direction:column;align-items:center;backdrop-filter:blur(2px)}
 .hero-panel .hero-place{margin-bottom:16px}
+
+/* ===================== v6 home (Dec 13) ===================== */
+/* hero: Kolby's flat lay back, extended (outpainted) edges; headline on a light panel below the tools */
+.hero-flat{background:#EFE6E2;height:auto;min-height:0;aspect-ratio:9/16;max-height:none;display:block}
+.hero-flat picture,.hero-flat img{position:absolute;inset:0;width:100%;height:100%}
+.hero-flat img{object-fit:cover;object-position:50% 0%}
+.hero-flat .hero-content{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:center;padding:0 20px calc(var(--bookbar-h) + 22px)}
+.hero-flat .hero-panel{background:rgba(255,251,248,.9);border:1px solid rgba(185,151,91,.45);box-shadow:0 10px 30px rgba(60,40,40,.10);padding:18px 30px 20px;min-width:min(78vw,320px)}
+.hero-flat .hero-title{font-size:clamp(2rem,8.6vw,2.8rem);letter-spacing:.12em;color:var(--ink)}
+.hero-flat .hero-place{color:var(--gold-text);letter-spacing:.36em;font-size:.72rem;margin-bottom:14px}
+.hero-flat .btn{min-width:170px;min-height:44px}
+
+/* service cards: matching AI flat lays, label under the photo */
+.svc-cards{padding-top:40px;padding-bottom:44px}
+.tiles-flat{gap:26px 14px}
+.tiles-flat .tile{aspect-ratio:auto;overflow:visible;background:transparent;color:var(--ink);display:flex;flex-direction:column;align-items:center}
+.tiles-flat .tile::after{display:none}
+.tiles-flat .tile-img{position:relative;display:block;width:100%;aspect-ratio:3/4;overflow:hidden;background:#F4ECE8;border:1px solid var(--line-soft)}
+.tiles-flat .tile-img picture,.tiles-flat .tile-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles-flat .tile-name{position:static;display:flex;flex-direction:column;align-items:center;gap:7px;margin-top:13px;font-family:var(--font-display);font-size:1.12rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);line-height:1.2;padding-left:.24em}
+.tiles-flat .tile-name::after{content:"";display:block;width:22px;height:1px;background:var(--gold)}
+.tiles-flat .tile:hover .tile-name{color:var(--blush-deep)}
+.tiles-flat .tile:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+
+/* meet the team row */
+.team-home h2,.reviews-home h2{font-style:italic;margin-bottom:26px}
+.team-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;text-align:center}
+.team-photo{display:block;margin:0 auto 12px;max-width:240px}
+.team-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.team-name{font-family:var(--font-display);font-size:1.5rem;margin:0;line-height:1.15}
+.team-role{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-text);font-weight:600;margin:5px 0 0}
+.owners-line{max-width:620px;margin:44px auto 0;text-align:center;border-top:1px solid var(--line);padding-top:30px}
+.owners-quote{font-family:var(--font-display);font-style:italic;font-size:clamp(1.35rem,4vw,1.75rem);line-height:1.35;margin:0 0 10px}
+.owners-sign{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:0}
+
+/* reviews */
+.review-grid{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.review-grid li{background:rgba(255,253,251,.78);border:1px solid rgba(185,151,91,.35);padding:24px 22px 20px;text-align:center}
+.review-grid blockquote{margin:0}
+.review-grid blockquote p{font-family:var(--font-display);font-style:italic;font-size:1.32rem;line-height:1.38;margin:0 0 14px}
+.review-grid footer{display:flex;flex-direction:column;gap:3px;align-items:center}
+.rv-name{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.rv-src{font-size:.74rem;color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
+.rv-src:hover{border-bottom-color:var(--gold)}
+.reviews-home .rating{margin:26px 0 0;font-size:.85rem;letter-spacing:.08em}
+.visit-band .actions{display:flex;flex-wrap:wrap;gap:10px}
+
+@media(min-width:700px){
+  .tiles-flat{grid-template-columns:repeat(3,1fr);gap:34px 22px}
+  .team-row{grid-template-columns:repeat(4,1fr);gap:24px}
+  .review-grid{grid-template-columns:1fr 1fr;gap:18px}
+}
+@media(min-width:800px){
+  .hero-flat{aspect-ratio:16/9;max-height:min(78vh,760px);min-height:480px}
+  .hero-flat img{object-position:50% 50%}
+  .hero-flat .hero-content{left:auto;right:5%;top:0;bottom:0;width:34%;align-items:center;padding:0}
+  .hero-flat .hero-panel{padding:28px 40px 30px;min-width:0;width:100%;max-width:380px}
+  .hero-flat .hero-title{font-size:clamp(2.2rem,3.4vw,3.2rem)}
+}
+@media(min-width:1000px){
+  .tiles-flat{grid-template-columns:repeat(6,1fr);gap:24px}
+}

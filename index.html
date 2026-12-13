@@ -11,7 +11,8 @@
   <link rel="preload" href="fonts/cormorant-n500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <link rel="preload" as="image" href="images/v5-home-hero-800.webp" type="image/webp" imagesrcset="images/v5-home-hero-800.webp 800w, images/v5-home-hero-1152.webp 1152w, images/v5-home-hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="images/v6-hero-m-800.webp" type="image/webp" media="(max-width: 799px)" imagesrcset="images/v6-hero-m-600.webp 600w, images/v6-hero-m-800.webp 800w, images/v6-hero-m-1152.webp 1152w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="images/v6-hero-d-1920.webp" type="image/webp" media="(min-width: 800px)" imagesrcset="images/v6-hero-d-1280.webp 1280w, images/v6-hero-d-1920.webp 1920w, images/v6-hero-d-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
   <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"K Beauty Lounge","url":"https://k-beauty-lounge.square.site","image":"images/hero-flatlay-1152.jpg","telephone":"+12159308252","email":"thekbeautylounge@gmail.com","address":{"@type":"PostalAddress","streetAddress":"240 York Rd, Unit A","addressLocality":"Warminster","addressRegion":"PA","postalCode":"18974","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":40.196748,"longitude":-75.102152},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"19:00"}],"sameAs":["https://www.instagram.com/k.beauty_lounge/","https://www.facebook.com/k.beautylounge","https://www.tiktok.com/@kbeautylounge","https://k-beauty-lounge.square.site"],"potentialAction":{"@type":"ReserveAction","target":"https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services"}}
   </script>
@@ -61,10 +62,12 @@
     </div>
   </div>
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero-flat" aria-labelledby="hero-title">
       <picture>
-        <source type="image/webp" srcset="images/v5-home-hero-800.webp 800w, images/v5-home-hero-1152.webp 1152w, images/v5-home-hero-1600.webp 1600w" sizes="100vw">
-        <img src="images/v5-home-hero-800.jpg" srcset="images/v5-home-hero-800.jpg 800w, images/v5-home-hero-1152.jpg 1152w, images/v5-home-hero-1600.jpg 1600w" sizes="100vw" width="1600" height="647" alt="The lash room at K Beauty Lounge: three treatment beds with pink bolsters, blush-pink curtains, an ivy and pink flower wall, and the glowing Yay! It&#8217;s Lash Day neon sign" fetchpriority="high">
+        <source media="(min-width: 800px)" type="image/webp" srcset="images/v6-hero-d-1280.webp 1280w, images/v6-hero-d-1920.webp 1920w, images/v6-hero-d-2560.webp 2560w" sizes="100vw">
+        <source media="(min-width: 800px)" srcset="images/v6-hero-d-1280.jpg 1280w, images/v6-hero-d-1920.jpg 1920w, images/v6-hero-d-2560.jpg 2560w" sizes="100vw">
+        <source type="image/webp" srcset="images/v6-hero-m-600.webp 600w, images/v6-hero-m-800.webp 800w, images/v6-hero-m-1152.webp 1152w" sizes="100vw">
+        <img src="images/v6-hero-m-800.jpg" srcset="images/v6-hero-m-600.jpg 600w, images/v6-hero-m-800.jpg 800w, images/v6-hero-m-1152.jpg 1152w" sizes="100vw" width="1152" height="2048" alt="Flat lay on white satin: a lash extension tray, rose-gold tweezers, a serum bottle, a cream jar, makeup brushes, a black hair dryer, rose-gold shears, a comb and cotton rounds" fetchpriority="high" decoding="async">
       </picture>
       <div class="hero-content">
         <div class="hero-panel">
@@ -75,15 +78,15 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section svc-cards">
       <div class="wrap">
-        <ul class="tiles">
-          <li><a class="tile" href="hair.html"><picture><source type="image/webp" srcset="images/v4-hair-08-400.webp 400w, images/v4-hair-08-700.webp 700w, images/v4-hair-08-1100.webp 1100w, images/v4-hair-08-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/v4-hair-08-700.jpg" srcset="images/v4-hair-08-400.jpg 400w, images/v4-hair-08-700.jpg 700w, images/v4-hair-08-1100.jpg 1100w, images/v4-hair-08-1600.jpg 1600w" sizes="(max-width: 700px) 50vw, 360px" width="1600" height="2133" alt="Honey blonde and copper layered cut in front of the K Beauty Lounge neon sign" loading="lazy" decoding="async"></picture><span class="tile-name">Hair<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-          <li><a class="tile" href="lashes.html"><picture><source type="image/webp" srcset="images/v4-lashes-12-400.webp 400w, images/v4-lashes-12-700.webp 700w, images/v4-lashes-12-1100.webp 1100w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/v4-lashes-12-700.jpg" srcset="images/v4-lashes-12-400.jpg 400w, images/v4-lashes-12-700.jpg 700w, images/v4-lashes-12-1100.jpg 1100w" sizes="(max-width: 700px) 50vw, 360px" width="1100" height="1467" alt="Client holding a sparkly heart mirror to show a fresh set of lash extensions at K Beauty Lounge" loading="lazy" decoding="async"></picture><span class="tile-name">Lashes<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-          <li><a class="tile" href="brows.html"><picture><source type="image/webp" srcset="images/v4-eyebrows-06-400.webp 400w, images/v4-eyebrows-06-700.webp 700w, images/v4-eyebrows-06-1100.webp 1100w, images/v4-eyebrows-06-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/v4-eyebrows-06-700.jpg" srcset="images/v4-eyebrows-06-400.jpg 400w, images/v4-eyebrows-06-700.jpg 700w, images/v4-eyebrows-06-1100.jpg 1100w, images/v4-eyebrows-06-1600.jpg 1600w" sizes="(max-width: 700px) 50vw, 360px" width="1600" height="2133" alt="Brow wax and lamination at K Beauty Lounge" loading="lazy" decoding="async"></picture><span class="tile-name">Brows<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-          <li><a class="tile" href="facials.html"><picture><source type="image/webp" srcset="images/v4-facials-04-400.webp 400w, images/v4-facials-04-700.webp 700w, images/v4-facials-04-1100.webp 1100w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/v4-facials-04-700.jpg" srcset="images/v4-facials-04-400.jpg 400w, images/v4-facials-04-700.jpg 700w, images/v4-facials-04-1100.jpg 1100w" sizes="(max-width: 700px) 50vw, 360px" width="1100" height="1467" alt="Client relaxing with a headband during a facial at K Beauty Lounge" loading="lazy" decoding="async"></picture><span class="tile-name">Facials<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-          <li><a class="tile" href="bridal.html"><picture><source type="image/webp" srcset="images/v4-bridal-08-400.webp 400w, images/v4-bridal-08-700.webp 700w, images/v4-bridal-08-1100.webp 1100w, images/v4-bridal-08-1600.webp 1600w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/v4-bridal-08-700.jpg" srcset="images/v4-bridal-08-400.jpg 400w, images/v4-bridal-08-700.jpg 700w, images/v4-bridal-08-1100.jpg 1100w, images/v4-bridal-08-1600.jpg 1600w" sizes="(max-width: 700px) 50vw, 360px" width="1600" height="2133" alt="Bridal makeup with a tiara and long dark waves, three-quarter view, against a flower wall" loading="lazy" decoding="async"></picture><span class="tile-name">Bridal<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-          <li><a class="tile" href="bridal.html#makeup"><picture><source type="image/webp" srcset="images/gallery-makeup-01-400.webp 400w, images/gallery-makeup-01-600.webp 600w, images/gallery-makeup-01.webp 1050w" sizes="(max-width: 700px) 50vw, 360px"><img src="images/gallery-makeup-01-600.jpg" srcset="images/gallery-makeup-01-400.jpg 400w, images/gallery-makeup-01-600.jpg 600w, images/gallery-makeup-01.jpg 1050w" sizes="(max-width: 700px) 50vw, 360px" width="1050" height="1400" alt="Bridal mehndi makeup with purple eyeshadow, a magenta lip and a floral hair piece at K Beauty Lounge" loading="lazy" decoding="async"></picture><span class="tile-name">Makeup<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <ul class="tiles tiles-flat">
+          <li><a class="tile" href="hair.html"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-hair-400.webp 400w, images/v6-card-hair-600.webp 600w, images/v6-card-hair-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-hair-600.jpg" srcset="images/v6-card-hair-400.jpg 400w, images/v6-card-hair-600.jpg 600w, images/v6-card-hair-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: rose-gold hair shears, a black comb and a round brush on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Hair</span></a></li>
+          <li><a class="tile" href="lashes.html"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-lashes-400.webp 400w, images/v6-card-lashes-600.webp 600w, images/v6-card-lashes-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-lashes-600.jpg" srcset="images/v6-card-lashes-400.jpg 400w, images/v6-card-lashes-600.jpg 600w, images/v6-card-lashes-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: an open lash extension tray and rose-gold tweezers on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Lashes</span></a></li>
+          <li><a class="tile" href="brows.html"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-brows-400.webp 400w, images/v6-card-brows-600.webp 600w, images/v6-card-brows-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-brows-600.jpg" srcset="images/v6-card-brows-400.jpg 400w, images/v6-card-brows-600.jpg 600w, images/v6-card-brows-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: a spoolie, a brow pencil and rose-gold tweezers on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Brows</span></a></li>
+          <li><a class="tile" href="facials.html"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-facials-400.webp 400w, images/v6-card-facials-600.webp 600w, images/v6-card-facials-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-facials-600.jpg" srcset="images/v6-card-facials-400.jpg 400w, images/v6-card-facials-600.jpg 600w, images/v6-card-facials-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: a rose quartz facial roller, a serum dropper bottle and cotton rounds on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Facials</span></a></li>
+          <li><a class="tile" href="bridal.html"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-bridal-400.webp 400w, images/v6-card-bridal-600.webp 600w, images/v6-card-bridal-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-bridal-600.jpg" srcset="images/v6-card-bridal-400.jpg 400w, images/v6-card-bridal-600.jpg 600w, images/v6-card-bridal-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: the lace edge of a bridal veil, pearls and a makeup brush on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Bridal</span></a></li>
+          <li><a class="tile" href="bridal.html#makeup"><span class="tile-img"><picture><source type="image/webp" srcset="images/v6-card-makeup-400.webp 400w, images/v6-card-makeup-600.webp 600w, images/v6-card-makeup-864.webp 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px"><img src="images/v6-card-makeup-600.jpg" srcset="images/v6-card-makeup-400.jpg 400w, images/v6-card-makeup-600.jpg 600w, images/v6-card-makeup-864.jpg 864w" sizes="(max-width: 700px) 46vw, (max-width: 1000px) 30vw, 180px" width="864" height="1152" alt="AI-generated flat lay: an eyeshadow palette, a lipstick and a makeup brush on white satin" loading="lazy" decoding="async"></picture></span><span class="tile-name">Makeup</span></a></li>
         </ul>
       </div>
     </section>
@@ -96,21 +99,33 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap owners">
-        <figure class="owners-photo"><picture><source type="image/webp" srcset="images/about-duo.webp 800w" sizes="(max-width: 700px) 86vw, 420px"><img src="images/about-duo.jpg" srcset="images/about-duo.jpg 800w" sizes="(max-width: 700px) 86vw, 420px" width="800" height="1200" alt="Karina and Kayla Kehler, the owners of K Beauty Lounge" loading="lazy" decoding="async"></picture></figure>
-        <div>
-          <h2>We’re Karina and Kayla.</h2>
-          <p>We always dreamed of opening a family business together, a place where our community could come in, slow down, and leave feeling beautiful.</p>
-          <p><a class="link-arrow" href="team.html">Meet the team <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    <section class="section team-home">
+      <div class="wrap">
+        <h2 class="center">Meet the team</h2>
+        <ul class="team-row">
+          <li><a class="team-photo" href="team.html" aria-label="Karina, meet the team"><picture><source type="image/webp" srcset="images/team-karina-400.webp 400w, images/team-karina-600.webp 600w, images/team-karina.webp 667w" sizes="(max-width: 700px) 44vw, 240px"><img src="images/team-karina-600.jpg" srcset="images/team-karina-400.jpg 400w, images/team-karina-600.jpg 600w, images/team-karina.jpg 667w" sizes="(max-width: 700px) 44vw, 240px" width="667" height="1000" alt="Karina Kehler, co-owner and master stylist at K Beauty Lounge" loading="lazy" decoding="async"></picture></a><p class="team-name">Karina</p><p class="team-role">Master stylist, co-owner</p></li>
+          <li><a class="team-photo" href="team.html" aria-label="Kayla, meet the team"><picture><source type="image/webp" srcset="images/team-kayla-400.webp 400w, images/team-kayla-600.webp 600w, images/team-kayla.webp 667w" sizes="(max-width: 700px) 44vw, 240px"><img src="images/team-kayla-600.jpg" srcset="images/team-kayla-400.jpg 400w, images/team-kayla-600.jpg 600w, images/team-kayla.jpg 667w" sizes="(max-width: 700px) 44vw, 240px" width="667" height="1000" alt="Kayla Kehler, co-owner of K Beauty Lounge" loading="lazy" decoding="async"></picture></a><p class="team-name">Kayla</p><p class="team-role">Esthetician and lash artist, co-owner</p></li>
+          <li><a class="team-photo" href="team.html" aria-label="Chloe, meet the team"><picture><source type="image/webp" srcset="images/team-chloe-400.webp 400w, images/team-chloe-600.webp 600w, images/team-chloe.webp 900w" sizes="(max-width: 700px) 44vw, 240px"><img src="images/team-chloe-600.jpg" srcset="images/team-chloe-400.jpg 400w, images/team-chloe-600.jpg 600w, images/team-chloe.jpg 900w" sizes="(max-width: 700px) 44vw, 240px" width="900" height="1200" alt="Chloe McGuigan, junior stylist at K Beauty Lounge" loading="lazy" decoding="async"></picture></a><p class="team-name">Chloe</p><p class="team-role">Junior stylist</p></li>
+          <li><a class="team-photo" href="team.html" aria-label="Lilly, meet the team"><picture><source type="image/webp" srcset="images/team-lilly-400.webp 400w, images/team-lilly.webp 575w, images/team-lilly-600.webp 600w" sizes="(max-width: 700px) 44vw, 240px"><img src="images/team-lilly.jpg" srcset="images/team-lilly-400.jpg 400w, images/team-lilly.jpg 575w, images/team-lilly-600.jpg 600w" sizes="(max-width: 700px) 44vw, 240px" width="600" height="914" alt="Lilly Ramos, licensed skin therapist at K Beauty Lounge" loading="lazy" decoding="async"></picture></a><p class="team-name">Lilly</p><p class="team-role">Skin therapist</p></li>
+        </ul>
+        <div class="owners-line">
+          <p class="owners-quote">“We always dreamed of opening a family business together, a place where our community could come in, slow down, and leave feeling beautiful.”</p>
+          <p class="owners-sign">Karina &amp; Kayla</p>
         </div>
+        <p class="center more"><a class="link-arrow" href="team.html">Our story <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
     </section>
 
-    <section class="section section-blush">
-      <div class="wrap quote">
-        <blockquote><p>“Kayla is amazing with lashes even when you get a refill they still look like you didn’t need one.”</p><footer>Teresa H</footer></blockquote>
-        <p class="rating"><a href="https://g.co/kgs/GJso9fX">4.8 on Google · 105 ratings</a></p>
+    <section class="section section-blush reviews-home">
+      <div class="wrap">
+        <h2 class="center">Kind words</h2>
+        <ul class="review-grid">
+          <li><blockquote><p>“Kayla is amazing with lashes even when you get a refill they still look like you didn’t need one. Karina is an amazing hair stylist she is amazing with reds and bright colors.”</p><footer><span class="rv-name">Teresa H</span><a class="rv-src" href="https://k-beauty-lounge.square.site">Google review, as shown on the salon’s Square site</a></footer></blockquote></li>
+          <li><blockquote><p>“Kayla took my eyebrows from holy cow to holy wow.”</p><footer><span class="rv-name">Rachael Toth</span><a class="rv-src" href="https://localitybiz.com/28307294/k-beauty-lounge-warminster">Google review</a></footer></blockquote></li>
+          <li><blockquote><p>“Chloe did exactly what I wanted and better. I already booked my next appointment.”</p><footer><span class="rv-name">Patricia Shivers</span><a class="rv-src" href="https://reviews.birdeye.com/k-beauty-lounge-170224026972737">Google review</a></footer></blockquote></li>
+          <li><blockquote><p>“I had Karina and Lillly come to my home and do my daughter&#8217;s hair and make up for graduation pictures. They were very nice and accommodating.”</p><footer><span class="rv-name">Kristin G.</span><a class="rv-src" href="https://www.yelp.com/biz/k-beauty-lounge-warminster">Yelp review</a></footer></blockquote></li>
+        </ul>
+        <p class="center rating"><a href="https://g.co/kgs/GJso9fX">4.8 on Google · 105 ratings</a></p>
       </div>
     </section>
 
@@ -125,7 +140,7 @@
           <li><span>Saturday</span><span>10am–7pm</span></li>
           <li><span>Sunday</span><span>Ask us</span></li>
         </ul>
-        <p class="actions"><a class="btn btn-blush" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book</a> <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=240+York+Rd+Unit+A+Warminster+PA+18974">Directions</a></p>
+        <p class="actions"><a class="btn btn-blush" href="https://book.squareup.com/appointments/z3a0oefn862jk3/location/LFDV954BZA72X/services">Book</a> <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=240+York+Rd+Unit+A+Warminster+PA+18974">Directions</a> <a class="btn btn-ghost" href="https://app.squareup.com/gift/MLYPTPAFVQ8Y3/order">Gift cards</a></p>
         <p class="fine-dark">2026 Bucks Happening Best Of finalist: <a href="https://bucks.happeningmag.com/happeninglist/2026-beauty-hair-color-central-bucks/">Hair Color</a> · <a href="https://bucks.happeningmag.com/happeninglist/2026-beauty-lashes-and-brows/">Lashes and Brows</a></p>
       </div>
     </section>

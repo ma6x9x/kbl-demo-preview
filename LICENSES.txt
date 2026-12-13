@@ -96,3 +96,20 @@ Skipped as duplicates of photos already on the site: bridal-07 (= makeup-01), ey
 Client consent for face photos has not been confirmed with the clients; this is an unpublished, noindex demo.
 
 Dec 12 2026 design pass (v4): the same photos, re-cropped and given one light shared color grade (auto-levels, small warm lift). No retouching. Provided by Kolby Kehler from K Beauty Lounge's Drive and Instagram, real client work. Client consent for face photos is still to be confirmed by the salon.
+
+Dec 13 2026 hero re-pick (v5): new hero crops from the same Dec 12 Drive photos, same light grade. Home hero is the salon's lash-room photo sent by Kolby on Dec 13 2026. Header logo: the pink K was recoloured to the brand pink sampled from the salon's logo.
+
+Dec 13 2026 home update (v6)
+- Home hero: Kolby's AI-GENERATED flat lay (images/hero-flatlay-*, see HOME HERO above) is back on the home page. Its edges were extended with AI outpainting so the white satin, marble corners and soft light continue, with no blur line. Kolby's original pixels are kept in the middle; only the added outer areas are newly generated.
+  - images/v6-hero-m-600.*, v6-hero-m-800.*, v6-hero-m-1152.* (1152x2048): extended downward for phones. Generated source: source/v6-gen/flatlay-outpaint-9x16.jpg.
+  - images/v6-hero-d-1280.*, v6-hero-d-1920.*, v6-hero-d-2560.* (2560x1440): extended left and right for desktop/tablet. Generated source: source/v6-gen/flatlay-outpaint-16x9.jpg.
+  - Script: source/process_v6.py.
+- Home service cards: AI-GENERATED images, made to match the style of Kolby's flat lay (white satin, soft light, rose-gold, black and blush tones). They are not photos of the salon's work. The real client photos stay on the service pages.
+  - images/v6-card-hair-*.*: rose-gold shears, black comb, round brush.
+  - images/v6-card-lashes-*.*: lash extension tray, rose-gold tweezers.
+  - images/v6-card-brows-*.*: spoolie, brow pencil, rose-gold tweezers.
+  - images/v6-card-facials-*.*: rose quartz facial roller, serum dropper bottle, cotton rounds.
+  - images/v6-card-bridal-*.*: lace edge of a bridal veil, pearls, makeup brush.
+  - images/v6-card-makeup-*.*: eyeshadow palette, lipstick, makeup brush.
+  - Generated sources: source/v6-gen/card-*.jpg. No brand names or text on the products.
+- Home reviews are real client reviews, quoted word for word, trimmed only at sentence ends; sources are linked on the page.
