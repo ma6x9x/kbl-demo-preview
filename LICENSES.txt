@@ -113,3 +113,8 @@ Dec 13 2026 home update (v6)
   - images/v6-card-makeup-*.*: eyeshadow palette, lipstick, makeup brush.
   - Generated sources: source/v6-gen/card-*.jpg. No brand names or text on the products.
 - Home reviews are real client reviews from Google (one as shown on the salon’s Square site), quoted word for word, trimmed only at sentence ends; sources are linked on the page.
+
+Dec 13 2026 home, team and service update (v7)
+- Home hero (images/v7-hero-m-*, v7-hero-d-*): AI-GENERATED. Kolby's AI flat lay was run through the image model again to extend it (upward for phones, to the right for desktop). The model redrew the whole scene, so small details differ from Kolby's original. Soft faded look is CSS only (a light desaturate plus a dark gradient). Sources: source/v7-gen/hero-mob-up.jpg, hero-desk-right.jpg. Script: source/process_v7.py.
+- Service page images (images/v7-svc-hair, lashes, brows, facials, bridal, makeup): AI-GENERATED SAMPLE IMAGES showing each service being done, no identifiable faces, no text or logos, lightly graded. They are not photos of the salon's work or clients. Replace with real in-progress shots from the salon when available. Sources: source/v7-gen/svc-*.jpg. Alt text on the pages says "AI sample image".
+- Per-person booking buttons use Square's own public link format https://app.squareup.com/appointments/book/... ?team_member_id=<staff token> (tokens come from the salon's public Square booking page). No Square account or setting was touched.
